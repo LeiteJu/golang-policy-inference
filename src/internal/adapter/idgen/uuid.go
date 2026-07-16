@@ -4,7 +4,7 @@ package idgen
 import (
 	"github.com/google/uuid"
 
-	"desafio/internal/ports"
+	"policyinference/internal/ports"
 )
 
 // Generator produz identificadores de inferência no formato UUID v7.

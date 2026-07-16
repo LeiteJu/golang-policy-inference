@@ -3,11 +3,11 @@ package services_test
 import (
 	"testing"
 
-	"desafio/internal/adapter/dotparser"
-	"desafio/internal/adapter/eval"
-	"desafio/internal/adapter/idgen"
-	"desafio/internal/domain"
-	"desafio/internal/services"
+	"policyinference/internal/adapter/dotparser"
+	"policyinference/internal/adapter/eval"
+	"policyinference/internal/adapter/idgen"
+	"policyinference/internal/domain"
+	"policyinference/internal/services"
 )
 
 // benchPolicy é a política de exemplo do enunciado, com três caminhos.

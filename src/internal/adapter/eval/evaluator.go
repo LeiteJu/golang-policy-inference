@@ -15,8 +15,8 @@ import (
 	"strconv"
 	"strings"
 
-	"desafio/internal/domain"
-	"desafio/internal/ports"
+	"policyinference/internal/domain"
+	"policyinference/internal/ports"
 )
 
 // Evaluator avalia condições contra um conjunto de fatos.

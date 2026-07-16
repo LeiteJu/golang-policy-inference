@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"desafio/internal/domain"
+	"policyinference/internal/domain"
 )
 
 func TestEvalTrueFalseCases(t *testing.T) {

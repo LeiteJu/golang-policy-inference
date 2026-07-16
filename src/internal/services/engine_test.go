@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"desafio/internal/domain"
+	"policyinference/internal/domain"
 )
 
 // --- Fakes das portas driven ---

@@ -12,12 +12,12 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"desafio/internal/adapter/dotparser"
-	"desafio/internal/adapter/eval"
-	"desafio/internal/adapter/httpapi"
-	"desafio/internal/adapter/idgen"
-	"desafio/internal/services"
-	"desafio/pkg/otellog"
+	"policyinference/internal/adapter/dotparser"
+	"policyinference/internal/adapter/eval"
+	"policyinference/internal/adapter/httpapi"
+	"policyinference/internal/adapter/idgen"
+	"policyinference/internal/services"
+	"policyinference/pkg/otellog"
 )
 
 // defaultPort é a porta padrão do serviço (D-015). Configurável via env PORT.

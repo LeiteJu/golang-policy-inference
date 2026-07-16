@@ -9,8 +9,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"desafio/internal/domain"
-	"desafio/internal/ports"
+	"policyinference/internal/domain"
+	"policyinference/internal/ports"
 )
 
 // Handler acopla o caso de uso e o logger à borda HTTP.

@@ -4,7 +4,7 @@
 // dessas abstrações, nunca de implementações concretas.
 package ports
 
-import "desafio/internal/domain"
+import "policyinference/internal/domain"
 
 // InferenceService é a porta DRIVING (primária/inbound): o caso de uso exposto
 // ao mundo externo. O adapter HTTP depende desta interface.

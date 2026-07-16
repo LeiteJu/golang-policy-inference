@@ -3,8 +3,8 @@
 package services
 
 import (
-	"desafio/internal/domain"
-	"desafio/internal/ports"
+	"policyinference/internal/domain"
+	"policyinference/internal/ports"
 )
 
 // Engine é o serviço de aplicação da inferência: compõe as portas driven

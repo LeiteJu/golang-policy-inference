@@ -9,8 +9,8 @@ import (
 
 	"github.com/awalterschulze/gographviz"
 
-	"desafio/internal/domain"
-	"desafio/internal/ports"
+	"policyinference/internal/domain"
+	"policyinference/internal/ports"
 )
 
 // Parser adapta o gographviz à porta ports.Parser.
