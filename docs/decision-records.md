@@ -62,8 +62,8 @@ Separar as classes de falha por status, com base nos erros de domínio:
 | Status | Quando |
 |--------|--------|
 | `400 Bad Request` | Entrada não interpretável: JSON inválido, `policy_dot` ausente, DOT malformado (`ErrInvalidDOT`). |
-| `422 Unprocessable Entity` | DOT interpretado, mas política semanticamente inválida: `ErrNoStartNode`, `ErrInvalidCond`, `ErrDanglingEdge`, `ErrCycle`. |
 | `405 Method Not Allowed` | Método diferente de `POST` no path do recurso. |
+| `422 Unprocessable Entity` | DOT interpretado, mas política semanticamente inválida: `ErrNoStartNode`, `ErrInvalidCond`, `ErrDanglingEdge`, `ErrCycle`. |
 | `500 Internal Server Error` | Falha inesperada. |
 
 ### Porquê
