@@ -1,0 +1,38 @@
+# ---------- Binários Go ----------
+# Executáveis compilados (inclui os gerados pelos scripts: server.exe, etc.)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Binário de teste gerado pelo `go test -c` / -o
+*.test
+bench.test
+
+# ---------- Testes / cobertura / profiling ----------
+*.out            # cover.out, cpu.out, mem.out, cd.out, ce.out...
+*.prof
+coverage.*
+profile.cov
+
+# ---------- Go modules / workspace ----------
+# Descomente se optar por vendoring:
+# /vendor/
+go.work
+go.work.sum
+
+# ---------- Teste de carga (load/) ----------
+# Virtual env e caches do Python (caso reintroduzido) e binário transitório.
+.venv/
+__pycache__/
+*.pyc
+
+# ---------- IDE / editor ----------
+.idea/
+*.swp
+*~
+
+# ---------- Sistema operacional ----------
+.DS_Store
+Thumbs.db
+desktop.ini

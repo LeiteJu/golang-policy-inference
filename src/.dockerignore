@@ -1,0 +1,7 @@
+# Artefatos e arquivos que não devem ir para o contexto de build.
+*.out
+*.exe
+*_test.go
+Dockerfile
+.dockerignore
+.git
